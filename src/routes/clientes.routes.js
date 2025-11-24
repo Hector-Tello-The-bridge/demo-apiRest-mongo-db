@@ -6,7 +6,7 @@ const { getAllClientes, createClient } = require('../controllers/clientes.contro
 
 //GET ALL CLIENTS
 
-router.get('/clientes/', getAllClientes)
+router.get('/', getAllClientes)
 
 //GET A CLIENT BY ID
 router.get('/clientes/:id', (req, res) => {

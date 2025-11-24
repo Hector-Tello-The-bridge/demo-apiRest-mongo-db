@@ -15,7 +15,6 @@ const ClienteSchema = new Schema({
         default: Date.now
     }
 
-
 })
 
 

@@ -28,7 +28,8 @@ app.use(express.json())
 
 
 //RUTAS
-app.use('/api/v1', require('./routes/clientes.routes'))
+// app.use('/api/v1/servicios', require('./routes/servicios.routes'))
+app.use('/api/v1/clientes/', require('./routes/clientes.routes'))
 
 
 //LISTENER
